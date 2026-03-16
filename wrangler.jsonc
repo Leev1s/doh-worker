@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "doh-worker",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-03-16",
+  "vars": {
+    "UPSTREAM_DOH": "https://cloudflare-dns.com/dns-query"
+  }
+}
